@@ -150,6 +150,14 @@ sudo kubectl get deployments,pods,services
 Run the `kubectl` command inside the VM. The two deployments should have
 1 and 3 ready replicas, respectively.
 
+Ingress added. to check run these :
+
+```bash
+curl 192.168.56.110
+curl -H "Host:app1.com" 192.168.56.110
+```
+open browser at 192.168.56.110 and it will show app3
+
 **To finish Part 2:** Add app3 and an Ingress at `192.168.56.110`:
 
 | Request host | Required app |

@@ -20,7 +20,7 @@ until sudo kubectl get nodes 2>/dev/null | grep -q " Ready"; do
 	waited=$((waited + 1))
 done
 
-sudo kubectl apply -f /vagrant/confs/	# deploy apps
+sudo kubectl apply -f /vagrant/confs/ -R
 
 sudo kubectl rollout status deployment/app1 --timeout=200s
 
