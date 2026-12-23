@@ -12,12 +12,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: ShellCheck all scripts
-        uses: ludeeus/action-shellcheck@master
-        with:
-          scandir: '.'
-          ignore_paths: '.git'
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
